@@ -10,3 +10,5 @@ console.log("name: ", name);
 console.log('city: ', city);
 console.log("date: ", date);
 console.table(aboutMe);
+
+//this is a comment to update git!!!!!
